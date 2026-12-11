@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Loops | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+                <h2>Skill<span>Voro</span></h2>
+                <p>Learn. Build. Achieve.</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LESSON -->
+
+    <section class="lesson-page">
+
+        <h1>Python Loops</h1>
+
+        <p>
+            Loops are used to repeat a block of code multiple times.
+        </p>
+
+
+        <!-- FOR LOOP -->
+
+        <h2>1. for Loop</h2>
+
+        <p>
+            A <b>for loop</b> is used to repeat a block of code
+            for each item in a sequence.
+        </p>
+
+        <pre>
+for i in range(1, 6):
+    print(i)
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+1
+2
+3
+4
+5
+        </pre>
+
+
+        <!-- WHILE LOOP -->
+
+        <h2>2. while Loop</h2>
+
+        <p>
+            A <b>while loop</b> repeats code as long as
+            a condition is true.
+        </p>
+
+        <pre>
+i = 1
+
+while i <= 5:
+    print(i)
+    i = i + 1
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+1
+2
+3
+4
+5
+        </pre>
+
+
+        <!-- SIMPLE EXAMPLE -->
+
+        <h2>3. Simple Example</h2>
+
+        <pre>
+for i in range(1, 6):
+    print("SkillVoro")
+        </pre>
+
+        <p>
+            This prints <b>SkillVoro</b> five times.
+        </p>
+
+
+        <!-- PRACTICE -->
+
+        <h2>4. Practice Question 📝</h2>
+
+        <p>
+            Write a Python program using a <b>for loop</b>
+            to print numbers from 1 to 10.
+        </p>
+
+
+        <!-- COMPLETE LESSON BUTTON -->
+
+        <button id="completeLesson">
+            ✅ Mark Lesson as Complete
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <a href="python-conditions.html" class="secondary-btn">
+                ← Previous
+            </a>
+
+            <a href="python-functions.html" class="primary-btn">
+                Next →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LESSON COMPLETION SCRIPT -->
+
+    <script>
+
+        const completeLessonButton =
+            document.getElementById("completeLesson");
+
+        completeLessonButton.addEventListener("click", function () {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+            localStorage.setItem(
+                "pythonLesson5Completed",
+                "true"
+            );
+
+            alert("Lesson 5 completed successfully! 🎉");
+
+        });
+
+
+        // Keep completed status after refreshing
+
+        if (
+            localStorage.getItem("pythonLesson5Completed")
+            === "true"
+        ) {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

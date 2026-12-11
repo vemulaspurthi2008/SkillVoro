@@ -1,0 +1,2292 @@
+/* =========================================================
+   SkillVoro WEBSITE
+   MAIN STYLESHEET
+========================================================= */
+
+
+/* =========================================================
+   1. RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f8fc;
+    color: #172033;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================================================
+   2. NAVBAR
+========================================================= */
+
+.navbar {
+    height: 82px;
+
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6.5%;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #e7e9f0;
+
+    position: relative;
+    z-index: 100;
+}
+
+
+/* ---------- LOGO ---------- */
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 210px;
+}
+
+.logo-symbol {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #3158d5;
+
+    border-radius: 10px;
+
+    font-size: 23px;
+
+    box-shadow:
+        0 7px 18px rgba(49, 88, 213, 0.18);
+}
+
+.logo-name h2 {
+    font-size: 21px;
+
+    line-height: 1;
+
+    letter-spacing: -0.5px;
+}
+
+.logo-name h2 span {
+    color: #3158d5;
+}
+
+.logo-name p {
+    font-size: 9px;
+
+    color: #7e8697;
+
+    margin-top: 4px;
+
+    letter-spacing: 0.2px;
+}
+
+
+/* ---------- NAV LINKS ---------- */
+
+.nav-links {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 29px;
+
+    flex: 1;
+}
+
+.nav-links a {
+    font-size: 13px;
+
+    font-weight: 500;
+
+    color: #30394b;
+
+    transition: 0.25s;
+}
+
+.nav-links a:hover {
+    color: #3158d5;
+}
+
+
+/* ---------- NAV ACTIONS ---------- */
+
+.nav-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 245px;
+
+    justify-content: flex-end;
+}
+
+.search-button {
+    width: 43px;
+    height: 40px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4e7ee;
+
+    border-radius: 9px;
+
+    font-size: 16px;
+
+    transition: 0.2s;
+}
+
+.search-button:hover {
+    background: #f4f6ff;
+}
+
+.login-button,
+.register-button {
+    height: 40px;
+
+    padding: 0 20px;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    transition: 0.2s;
+}
+
+.login-button {
+    color: #3158d5;
+
+    background: #ffffff;
+
+    border: 1px solid #3158d5;
+}
+
+.login-button:hover {
+    background: #f1f4ff;
+}
+
+.register-button {
+    color: #ffffff;
+
+    background: #3158d5;
+
+    border: 1px solid #3158d5;
+
+    box-shadow:
+        0 7px 16px rgba(49, 88, 213, 0.18);
+}
+
+.register-button:hover {
+    background: #2545b8;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   3. HERO SECTION
+========================================================= */
+
+.hero {
+    min-height: 340px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 35px 6.5%;
+
+    background:
+        linear-gradient(
+            110deg,
+            #f9f9ff 0%,
+            #f2f2ff 52%,
+            #f7f7ff 100%
+        );
+
+    overflow: hidden;
+}
+
+
+/* ---------- HERO LEFT ---------- */
+
+.hero-content {
+    width: 50%;
+
+    padding-left: 1px;
+
+    position: relative;
+
+    z-index: 5;
+}
+
+.hero-content h1 {
+    font-size: 51px;
+
+    line-height: 1.08;
+
+    letter-spacing: -2px;
+
+    color: #152033;
+}
+
+.hero-content h1 span {
+    color: #3158d5;
+}
+
+.hero-content p {
+    max-width: 500px;
+
+    margin-top: 18px;
+
+    font-size: 15px;
+
+    line-height: 1.65;
+
+    color: #424b5c;
+}
+
+.hero-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-top: 25px;
+}
+
+.explore-button,
+.learning-path-button {
+    height: 46px;
+
+    padding: 0 28px;
+
+    border-radius: 7px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    transition: 0.25s;
+}
+
+.explore-button {
+    color: white;
+
+    border: none;
+
+    background: #3158d5;
+
+    box-shadow:
+        0 9px 20px rgba(49, 88, 213, 0.2);
+}
+
+.explore-button:hover {
+    background: #2545b8;
+
+    transform: translateY(-2px);
+}
+
+.learning-path-button {
+    color: #3158d5;
+
+    background: #ffffff;
+
+    border: 1px solid #3158d5;
+}
+
+.learning-path-button:hover {
+    background: #f0f3ff;
+}
+
+
+/* ---------- HERO RIGHT ---------- */
+
+.hero-visual {
+    width: 50%;
+
+    height: 340px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* Background shape */
+
+.hero-background-shape {
+    width: 400px;
+    height: 250px;
+
+    position: absolute;
+
+    right: 30px;
+
+    top: 35px;
+
+    background: #e9e8ff;
+
+    border-radius: 45% 55% 50% 40%;
+}
+
+.hero-background-shape-two {
+    width: 220px;
+    height: 150px;
+
+    position: absolute;
+
+    right: 5px;
+
+    top: 85px;
+
+    background: #dedfff;
+
+    border-radius: 50%;
+}
+
+
+/* ---------- STUDENT ---------- */
+
+.student-image-container {
+    width: 380px;
+    height: 325px;
+
+    position: relative;
+
+    z-index: 3;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.student-placeholder {
+    width: 260px;
+    height: 285px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 160px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #eef0ff,
+            #e3e7ff
+        );
+
+    border-radius: 120px 120px 0 0;
+
+    box-shadow:
+        0 18px 45px rgba(52, 65, 120, 0.12);
+}
+
+
+/* ---------- FLOATING ICONS ---------- */
+
+.floating-icon {
+    width: 58px;
+    height: 58px;
+
+    position: absolute;
+
+    z-index: 8;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #ffffff;
+
+    font-size: 23px;
+
+    box-shadow:
+        0 10px 22px rgba(50, 60, 130, 0.14);
+}
+
+.book-icon {
+    left: 55px;
+    top: 78px;
+
+    background: #8654d9;
+}
+
+.graduation-icon {
+    right: 55px;
+    top: 90px;
+
+    background: #3967dc;
+}
+
+
+/* =========================================================
+   4. DASHBOARD SECTION
+========================================================= */
+
+.dashboard-section {
+    width: 100%;
+
+    min-height: 590px;
+
+    display: flex;
+
+    background: #f8f9fc;
+
+    border-top: 1px solid #e1e3e9;
+}
+
+
+/* =========================================================
+   5. SIDEBAR
+========================================================= */
+
+.sidebar {
+    width: 235px;
+
+    flex-shrink: 0;
+
+    background: #ffffff;
+
+    border-right: 1px solid #e1e4eb;
+
+    padding: 15px 12px;
+}
+
+
+/* ---------- SIDEBAR LOGO ---------- */
+
+.sidebar-logo {
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding-left: 10px;
+
+    margin-bottom: 14px;
+}
+
+.sidebar-logo-icon {
+    font-size: 25px;
+
+    color: #3158d5;
+}
+
+.sidebar-logo h2 {
+    font-size: 19px;
+}
+
+.sidebar-logo h2 span {
+    color: #3158d5;
+}
+
+
+/* ---------- SIDEBAR MENU ---------- */
+
+.sidebar-menu {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.sidebar-item {
+    height: 39px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0 12px;
+
+    border-radius: 7px;
+
+    color: #465063;
+
+    font-size: 12px;
+
+    transition: 0.2s;
+}
+
+.sidebar-item span {
+    width: 18px;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+.sidebar-item:hover {
+    background: #f1f4ff;
+
+    color: #3158d5;
+}
+
+.sidebar-item.active {
+    color: #ffffff;
+
+    background: #3158d5;
+
+    box-shadow:
+        0 5px 13px rgba(49, 88, 213, 0.18);
+}
+
+.sidebar-item.logout {
+    margin-top: 5px;
+
+    color: #e55353;
+}
+
+
+/* =========================================================
+   6. DASHBOARD CONTENT
+========================================================= */
+
+.dashboard-content {
+    flex: 1;
+
+    padding: 0 28px 20px;
+
+    min-width: 0;
+}
+
+
+/* ---------- TOP BAR ---------- */
+
+.dashboard-topbar {
+    height: 67px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+.dashboard-topbar h2 {
+    font-size: 18px;
+
+    color: #172033;
+}
+
+.student-profile {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.notification {
+    position: relative;
+
+    margin-right: 7px;
+
+    font-size: 16px;
+}
+
+.notification span {
+    width: 15px;
+    height: 15px;
+
+    position: absolute;
+
+    top: -7px;
+    right: -7px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #3158d5;
+
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 8px;
+}
+
+.profile-image {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f2e4da;
+
+    font-size: 18px;
+}
+
+.profile-details {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+.profile-details strong {
+    font-size: 11px;
+}
+
+.profile-details small {
+    font-size: 9px;
+
+    color: #7e8798;
+}
+
+.profile-arrow {
+    margin-left: 7px;
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   7. STATISTICS
+========================================================= */
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 16px;
+}
+
+.stat-card {
+    min-height: 86px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 13px 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4e7ed;
+
+    border-radius: 8px;
+
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px rgba(31, 45, 80, 0.06);
+}
+
+.stat-icon {
+    width: 53px;
+    height: 53px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    font-size: 24px;
+}
+
+.stat-icon.purple {
+    background: #eeeaff;
+}
+
+.stat-icon.green {
+    background: #dcf7e9;
+}
+
+.stat-icon.orange {
+    background: #fff0d0;
+}
+
+.stat-icon.blue {
+    background: #e0edff;
+}
+
+.stat-info p {
+    font-size: 10px;
+
+    color: #606a7b;
+
+    margin-bottom: 3px;
+}
+
+.stat-info h3 {
+    font-size: 23px;
+
+    line-height: 1;
+
+    margin-bottom: 6px;
+}
+
+.stat-info a,
+.stat-info span {
+    font-size: 8px;
+
+    color: #3158d5;
+}
+
+.stat-info span {
+    color: #637083;
+}
+
+
+/* =========================================================
+   8. DASHBOARD MAIN GRID
+========================================================= */
+
+.dashboard-grid {
+    display: grid;
+
+    grid-template-columns:
+        1.2fr
+        1.25fr
+        0.8fr;
+
+    gap: 15px;
+}
+
+.dashboard-card {
+    background: #ffffff;
+
+    border: 1px solid #e4e7ed;
+
+    border-radius: 8px;
+
+    padding: 15px;
+}
+
+.dashboard-card > h3 {
+    font-size: 14px;
+
+    margin-bottom: 17px;
+}
+
+
+/* =========================================================
+   9. PROGRESS CARD
+========================================================= */
+
+.progress-card {
+    min-height: 250px;
+}
+
+.progress-content {
+    display: flex;
+
+    align-items: center;
+
+    gap: 28px;
+
+    min-height: 160px;
+}
+
+
+/* ---------- CIRCLE ---------- */
+
+.progress-circle {
+    width: 132px;
+    height: 132px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        conic-gradient(
+            #3158d5 0deg 281deg,
+            #dfe2e8 281deg 360deg
+        );
+
+    position: relative;
+}
+
+.progress-circle::before {
+    content: "";
+
+    position: absolute;
+
+    width: 104px;
+    height: 104px;
+
+    background: #ffffff;
+
+    border-radius: 50%;
+}
+
+.progress-circle-inner {
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+.progress-circle-inner strong {
+    font-size: 21px;
+}
+
+.progress-circle-inner span {
+    font-size: 7px;
+
+    color: #7b8493;
+
+    margin-top: 3px;
+}
+
+
+/* ---------- LEGEND ---------- */
+
+.progress-legend {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    flex: 1;
+}
+
+.progress-legend div {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 10px;
+
+    color: #40495b;
+}
+
+.progress-legend strong {
+    margin-left: auto;
+}
+
+.legend-dot {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+}
+
+.blue-dot {
+    background: #3158d5;
+}
+
+.orange-dot {
+    background: #f3a72d;
+}
+
+.light-blue-dot {
+    background: #8faef5;
+}
+
+
+/* =========================================================
+   10. CARD LINK
+========================================================= */
+
+.card-link {
+    display: inline-block;
+
+    margin-top: 8px;
+
+    font-size: 9px;
+
+    color: #3158d5;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   11. RECENT COURSES
+========================================================= */
+
+.recent-courses {
+    min-height: 250px;
+}
+
+.course-row {
+    display: flex;
+
+    gap: 11px;
+
+    margin-bottom: 13px;
+}
+
+.course-image {
+    width: 67px;
+    height: 46px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 6px;
+
+    color: white;
+
+    font-size: 19px;
+}
+
+.course-image.java {
+    background:
+        linear-gradient(
+            135deg,
+            #071f6c,
+            #020e40
+        );
+}
+
+.course-image.web {
+    background:
+        linear-gradient(
+            135deg,
+            #213b76,
+            #10234c
+        );
+}
+
+.course-image.database {
+    background:
+        linear-gradient(
+            135deg,
+            #063d30,
+            #061f1b
+        );
+}
+
+.course-details {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.course-title {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 8px;
+}
+
+.course-title strong {
+    font-size: 9px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+.course-title span {
+    padding: 3px 7px;
+
+    background: #edf3ff;
+
+    color: #3158d5;
+
+    border-radius: 8px;
+
+    font-size: 7px;
+
+    white-space: nowrap;
+}
+
+.course-title span.completed {
+    color: #269b5c;
+
+    background: #e4f8eb;
+}
+
+
+/* ---------- COURSE PROGRESS ---------- */
+
+.course-progress {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-top: 7px;
+}
+
+.course-progress > div {
+    height: 4px;
+
+    flex: 1;
+
+    background: #e4e7ed;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.course-progress > div > span {
+    display: block;
+
+    height: 100%;
+
+    background: #3158d5;
+
+    border-radius: 10px;
+}
+
+.course-progress > div > span.completed-bar {
+    background: #32a968;
+}
+
+.course-progress > strong {
+    font-size: 8px;
+}
+
+
+/* =========================================================
+   12. UPCOMING TASKS
+========================================================= */
+
+.tasks-card {
+    min-height: 250px;
+}
+
+.task {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding-bottom: 13px;
+
+    margin-bottom: 13px;
+
+    border-bottom: 1px solid #eef0f4;
+}
+
+.task-icon {
+    width: 29px;
+    height: 29px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+}
+
+.purple-task {
+    background: #f1eaff;
+}
+
+.red-task {
+    background: #ffe9e9;
+}
+
+.yellow-task {
+    background: #fff5d9;
+}
+
+.task div:last-child {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+.task strong {
+    font-size: 9px;
+}
+
+.task span {
+    font-size: 8px;
+
+    color: #7b8493;
+}
+
+
+/* =========================================================
+   13. BOTTOM DASHBOARD
+========================================================= */
+
+.bottom-dashboard {
+    display: grid;
+
+    grid-template-columns:
+        2fr
+        0.8fr;
+
+    gap: 15px;
+
+    margin-top: 15px;
+}
+
+
+/* =========================================================
+   14. LEARNING PATH
+========================================================= */
+
+.learning-path-card {
+    min-height: 155px;
+}
+
+.learning-path {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 8px;
+
+    margin-top: 23px;
+}
+
+.path-step {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    min-width: 70px;
+}
+
+.path-icon {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #eef0f4;
+
+    color: #7d8798;
+
+    font-size: 15px;
+
+    margin-bottom: 7px;
+}
+
+.path-step strong {
+    font-size: 8px;
+
+    line-height: 1.3;
+}
+
+.path-step span {
+    font-size: 7px;
+
+    color: #7d8798;
+
+    margin-top: 4px;
+}
+
+.completed-step .path-icon {
+    background: #dcf8e9;
+
+    color: #2ba967;
+}
+
+.completed-step span {
+    color: #2ba967;
+}
+
+.progress-step .path-icon {
+    background: #fff0d2;
+
+    color: #df9620;
+}
+
+.progress-step span {
+    color: #df9620;
+}
+
+.path-arrow {
+    color: #7d8798;
+
+    font-size: 20px;
+
+    margin-top: -20px;
+}
+
+
+/* =========================================================
+   15. MOTIVATION CARD
+========================================================= */
+
+.motivation-card {
+    min-height: 155px;
+
+    padding: 20px 22px;
+
+    border-radius: 8px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #5662d9,
+            #3f51c7
+        );
+
+    color: white;
+
+    box-shadow:
+        0 10px 25px rgba(64, 81, 199, 0.15);
+}
+
+.motivation-card h3 {
+    font-size: 12px;
+
+    margin-bottom: 25px;
+}
+
+.motivation-card blockquote {
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    max-width: 260px;
+}
+
+.motivation-card p {
+    margin-top: 12px;
+
+    font-size: 9px;
+
+    opacity: 0.9;
+}
+
+
+/* =========================================================
+   16. FOOTER
+========================================================= */
+
+footer {
+    min-height: 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #ffffff;
+
+    border-top: 1px solid #e6e8ee;
+
+    color: #7d8595;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   17. RESPONSIVE — TABLET
+========================================================= */
+
+@media (max-width: 1150px) {
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+    .tasks-card {
+        grid-column: span 2;
+    }
+
+    .stats-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   18. RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 800px) {
+
+    /* NAVBAR */
+
+    .navbar {
+        height: 70px;
+
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .logo {
+        min-width: auto;
+    }
+
+    .nav-actions {
+        min-width: auto;
+    }
+
+    .search-button {
+        display: none;
+    }
+
+    .login-button,
+    .register-button {
+        padding: 0 13px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        flex-direction: column;
+
+        padding: 45px 20px;
+
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+
+    .hero-visual {
+        width: 100%;
+
+        margin-top: 30px;
+
+        height: 300px;
+    }
+
+
+    /* DASHBOARD */
+
+    .dashboard-section {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+
+        border-right: none;
+
+        border-bottom: 1px solid #e1e4eb;
+
+        padding: 10px 15px;
+    }
+
+    .sidebar-logo {
+        display: none;
+    }
+
+    .sidebar-menu {
+        display: grid;
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 5px;
+    }
+
+    .sidebar-item {
+        justify-content: center;
+
+        padding: 0 5px;
+
+        font-size: 9px;
+    }
+
+    .sidebar-item span {
+        display: none;
+    }
+
+    .sidebar-item.logout {
+        margin-top: 0;
+    }
+
+    .dashboard-content {
+        padding: 0 15px 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tasks-card {
+        grid-column: auto;
+    }
+
+    .bottom-dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-path {
+        overflow-x: auto;
+
+        justify-content: flex-start;
+
+        padding-bottom: 10px;
+    }
+
+    .path-arrow {
+        flex-shrink: 0;
+    }
+
+}
+
+
+/* =========================================================
+   19. SMALL MOBILE
+========================================================= */
+
+@media (max-width: 500px) {
+
+    .logo-name h2 {
+        font-size: 18px;
+    }
+
+    .logo-name p {
+        font-size: 7px;
+    }
+
+    .register-button {
+        display: none;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+
+        letter-spacing: -1px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .explore-button,
+    .learning-path-button {
+        width: 100%;
+    }
+
+    .student-placeholder {
+        width: 220px;
+        height: 245px;
+
+        font-size: 125px;
+    }
+
+    .hero-background-shape {
+        width: 300px;
+    }
+
+    .book-icon {
+        left: 15px;
+    }
+
+    .graduation-icon {
+        right: 15px;
+    }
+
+    .dashboard-topbar h2 {
+        font-size: 16px;
+    }
+
+    .profile-details {
+        display: none;
+    }
+
+    .progress-content {
+        flex-direction: column;
+    }
+
+    .progress-legend {
+        width: 100%;
+    }
+
+    .course-title {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+}
+/* ==========================================
+   SkillVoro - COURSES SECTION
+   ========================================== */
+
+.courses-section {
+    padding: 80px 8%;
+    background: #f8faff;
+    text-align: center;
+}
+
+.section-title p {
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    font-size: 38px;
+    margin: 0 0 10px;
+    color: #1e293b;
+}
+
+.section-title span {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.courses-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.course-card {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.course-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    font-size: 22px;
+    color: #1e293b;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    color: #64748b;
+    line-height: 1.6;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.course-btn {
+    border: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.course-btn:hover {
+    background: #3730a3;
+}
+/* ==========================================
+   PYTHON COURSE PAGE
+========================================== */
+
+.python-hero {
+    padding: 55px 8%;
+    background: linear-gradient(135deg, #eef3ff, #f8f9ff);
+    border-bottom: 1px solid #e2e6ef;
+}
+
+.course-label {
+    color: #3158d5;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.python-hero h1 {
+    font-size: 42px;
+    color: #172033;
+    margin-bottom: 15px;
+}
+
+.course-description {
+    max-width: 650px;
+    color: #5b6577;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.course-details {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+    flex-wrap: wrap;
+}
+
+.course-details span {
+    background: white;
+    border: 1px solid #dfe4ee;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    color: #4d5668;
+}
+
+
+/* ==========================================
+   PYTHON MAIN CONTAINER
+========================================== */
+
+.python-container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 35px 20px 60px;
+}
+
+
+/* ==========================================
+   PROGRESS
+========================================== */
+
+.python-progress {
+    background: white;
+    border: 1px solid #e1e5ec;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.python-progress h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.python-progress p {
+    font-size: 11px;
+    color: #777f90;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background: #e6e9ef;
+    border-radius: 10px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #3158d5;
+    border-radius: 10px;
+}
+
+
+/* ==========================================
+   LESSONS
+========================================== */
+
+.lessons-section h2 {
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+
+.section-subtitle {
+    color: #70798a;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   LESSON CARD
+========================================== */
+
+.lesson-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    background: white;
+
+    border: 1px solid #e2e6ed;
+
+    border-radius: 10px;
+
+    padding: 18px;
+
+    margin-bottom: 12px;
+
+    transition: 0.2s;
+}
+
+.lesson-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.06);
+}
+
+
+/* LESSON NUMBER */
+
+.lesson-number {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eef2ff;
+
+    color: #3158d5;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* LESSON CONTENT */
+
+.lesson-content {
+    flex: 1;
+}
+
+.lesson-content h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.lesson-content p {
+    color: #687284;
+    font-size: 10px;
+    line-height: 1.5;
+    margin-bottom: 6px;
+}
+
+.lesson-content span {
+    color: #8a92a1;
+    font-size: 9px;
+}
+
+
+/* LESSON BUTTON */
+
+.lesson-btn {
+    border: none;
+
+    background: #3158d5;
+
+    color: white;
+
+    padding: 10px 16px;
+
+    border-radius: 6px;
+
+    font-size: 10px;
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+.lesson-btn:hover {
+    background: #2648b8;
+}
+
+
+/* ==========================================
+   COURSE GOAL
+========================================== */
+
+.course-goal {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 30px;
+
+    padding: 22px;
+
+    background: #eef3ff;
+
+    border: 1px solid #d9e2ff;
+
+    border-radius: 10px;
+}
+
+.course-goal > div:first-child {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+}
+
+.course-goal h2 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.course-goal p {
+    color: #5d6678;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   PYTHON PAGE MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .python-hero {
+        padding: 40px 20px;
+    }
+
+    .python-hero h1 {
+        font-size: 32px;
+    }
+
+    .python-container {
+        padding: 25px 15px 45px;
+    }
+
+    .lesson-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .lesson-content {
+        min-width: calc(100% - 70px);
+    }
+
+    .lesson-btn {
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    .course-goal {
+        align-items: flex-start;
+    }
+
+}
+/* PYTHON COURSE COMPLETION PAGE */
+
+.completion-page {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.completion-card {
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+    background: white;
+    padding: 50px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.completion-icon {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.completion-card h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.completion-card h2 {
+    margin-bottom: 20px;
+}
+
+.completion-card p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.completion-score {
+    margin: 30px 0;
+    padding: 25px;
+    border-radius: 15px;
+    background: #f5f7ff;
+}
+
+.completion-score h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.completion-score strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.completion-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.secondary-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 2px solid #333;
+}
+
+@media (max-width: 600px) {
+
+    .completion-card {
+        padding: 35px 20px;
+    }
+
+    .completion-card h1 {
+        font-size: 32px;
+    }
+
+}
+/* COMPLETION PROGRESS */
+
+.completed-progress {
+    margin: 30px 0;
+    padding: 25px;
+    background: #f5f7ff;
+    border-radius: 15px;
+}
+
+.completed-progress h3 {
+    margin-bottom: 10px;
+}
+
+.completed-progress p {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.completed-progress-bar {
+    width: 100%;
+    height: 14px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.completed-progress-fill {
+    width: 100%;
+    height: 100%;
+    background: #4CAF50;
+    border-radius: 10px;
+}
+/* PYTHON MINI PROJECT CALCULATOR */
+
+.project-calculator {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+
+.project-calculator input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.project-calculator input:focus {
+    outline: none;
+    border-color: #4f46e5;
+}
+
+.project-calculator .primary-btn {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#marksResult {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f5f7ff;
+    border-radius: 10px;
+    line-height: 2;
+    font-size: 17px;
+    font-weight: bold;
+}
+/* PYTHON CERTIFICATE */
+
+.certificate-page {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.certificate-card {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    background: white;
+    padding: 60px;
+    border: 8px solid #e6c35c;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+.certificate-icon {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.certificate-label {
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.certificate-card h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.certificate-card h2 {
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.certificate-text {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.certificate-line {
+    width: 70%;
+    height: 2px;
+    background: #ddd;
+    margin: 30px auto;
+}
+
+.certificate-details {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.certificate-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.certificate-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.certificate-actions button {
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+    .certificate-card {
+        padding: 35px 20px;
+        border-width: 5px;
+    }
+
+    .certificate-card h1 {
+        font-size: 30px;
+    }
+
+    .certificate-card h2 {
+        font-size: 24px;
+    }
+
+    .certificate-details {
+        flex-direction: column;
+    }
+
+}

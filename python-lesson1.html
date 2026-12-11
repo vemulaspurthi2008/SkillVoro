@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Introduction to Python | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+
+                <h2>Skill<span>Voro</span></h2>
+
+                <p>Learn. Build. Achieve.</p>
+
+            </div>
+
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="python.html">Python Course</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- LESSON -->
+
+    <main class="lesson-page">
+
+        <div class="lesson-header">
+
+            <a href="python.html" class="back-button">
+                ← Back to Python Course
+            </a>
+
+            <p class="course-label">
+                PYTHON PROGRAMMING • LESSON 01
+            </p>
+
+            <h1>
+                Introduction to Python 🐍
+            </h1>
+
+            <p>
+                Learn what Python is, where it is used,
+                and write your first Python program.
+            </p>
+
+        </div>
+
+
+        <!-- LESSON CONTENT -->
+
+        <section class="lesson-content-box">
+
+            <h2>
+                What is Python?
+            </h2>
+
+            <p>
+                Python is a high-level, interpreted and
+                general-purpose programming language.
+                It is known for its simple and readable syntax.
+            </p>
+
+
+            <h2>
+                Why Learn Python?
+            </h2>
+
+            <p>
+                Python is widely used in many areas of technology.
+            </p>
+
+
+            <div class="topic-list">
+
+                <div>
+                    🌐 Web Development
+                </div>
+
+                <div>
+                    🤖 Artificial Intelligence
+                </div>
+
+                <div>
+                    📊 Data Science
+                </div>
+
+                <div>
+                    ⚙️ Automation
+                </div>
+
+                <div>
+                    🧠 Machine Learning
+                </div>
+
+            </div>
+
+
+            <h2>
+                Your First Python Program
+            </h2>
+
+            <p>
+                The <strong>print()</strong> function is used
+                to display information on the screen.
+            </p>
+
+
+            <div class="code-box">
+
+                <pre><code>print("Hello, World!")</code></pre>
+
+            </div>
+
+
+            <h2>
+                Output
+            </h2>
+
+            <div class="output-box">
+
+                <pre>Hello, World!</pre>
+
+            </div>
+
+
+            <h2>
+                🧠 Remember
+            </h2>
+
+            <div class="remember-box">
+
+                Python is a high-level, interpreted,
+                general-purpose programming language
+                with simple and readable syntax.
+
+            </div>
+
+
+            <!-- COMPLETE BUTTON -->
+
+            <div class="lesson-complete">
+
+                <button id="completeLesson">
+                    ✅ Mark Lesson as Complete
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 SkillVoro. Learn. Build. Achieve.
+        </p>
+
+    </footer>
+
+
+    <!-- LESSON COMPLETION SCRIPT -->
+
+    <script>
+
+        const completeLessonButton =
+            document.getElementById("completeLesson");
+
+        completeLessonButton.addEventListener("click", function () {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+            localStorage.setItem(
+                "pythonLesson1Completed",
+                "true"
+            );
+
+            alert("Lesson completed successfully! 🎉");
+
+        });
+
+
+        // Keep the lesson completed after refreshing
+
+        if (
+            localStorage.getItem("pythonLesson1Completed")
+            === "true"
+        ) {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

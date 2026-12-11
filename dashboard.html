@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | SkillVoro</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7ff;
+            color: #222;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        .navbar {
+            background: white;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            font-size: 35px;
+        }
+
+        .logo-text h2 {
+            margin: 0;
+        }
+
+        .logo-text h2 span {
+            color: #4f46e5;
+        }
+
+        .logo-text p {
+            margin: 3px 0 0;
+            font-size: 13px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #4f46e5;
+        }
+
+
+        /* ================= DASHBOARD ================= */
+
+        .dashboard {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .welcome {
+            margin-bottom: 30px;
+        }
+
+        .welcome h1 {
+            font-size: 36px;
+            margin-bottom: 8px;
+        }
+
+        .welcome p {
+            font-size: 17px;
+            color: #666;
+        }
+
+
+        /* ================= GRID ================= */
+
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+
+        /* ================= CARDS ================= */
+
+        .dashboard-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+        }
+
+        .dashboard-card .icon {
+            font-size: 40px;
+        }
+
+        .dashboard-card h3 {
+            margin: 15px 0 8px;
+        }
+
+        .dashboard-card p {
+            line-height: 1.6;
+            color: #555;
+        }
+
+
+        /* ================= PROGRESS ================= */
+
+        .progress-bar {
+            width: 100%;
+            height: 12px;
+            background: #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 15px;
+        }
+
+        .progress-fill {
+            width: 0%;
+            height: 100%;
+            background: #4CAF50;
+            transition: width 0.5s ease;
+        }
+
+
+        /* ================= BUTTONS ================= */
+
+        .dashboard-buttons {
+            margin-top: 15px;
+        }
+
+        .dashboard-buttons a {
+            display: inline-block;
+            padding: 11px 18px;
+            background: #4f46e5;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .dashboard-buttons a:hover {
+            background: #3730a3;
+        }
+
+
+        /* ================= TEXT ================= */
+
+        .completed {
+            color: #16a34a;
+            font-weight: bold;
+        }
+
+        .score {
+            font-size: 30px;
+            color: #4f46e5;
+        }
+
+        .full-card {
+            grid-column: 1 / -1;
+        }
+
+
+        /* ================= CERTIFICATE ================= */
+
+        .certificate-card {
+            text-align: center;
+            border: 2px solid #6366f1;
+        }
+
+        .certificate-card .icon {
+            font-size: 55px;
+        }
+
+
+        /* ================= SKILLS ================= */
+
+        .skills-card {
+            grid-column: 1 / -1;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-item {
+            padding: 12px 18px;
+            background: #eef2ff;
+            border: 1px solid #c7d2fe;
+            border-radius: 25px;
+            color: #3730a3;
+            font-weight: bold;
+        }
+
+
+        /* ================= ACHIEVEMENTS ================= */
+
+        .achievements-card {
+            grid-column: 1 / -1;
+        }
+
+        .achievements-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .achievement-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 18px;
+            background: #fafaff;
+            border: 1px solid #e0e7ff;
+            border-radius: 12px;
+        }
+
+        .achievement-icon {
+            font-size: 38px;
+        }
+
+        .achievement-item h4 {
+            margin: 0 0 5px;
+            color: #3730a3;
+        }
+
+        .achievement-item p {
+            margin: 0;
+            font-size: 14px;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: white;
+            margin-top: 50px;
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 800px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .dashboard-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .achievements-list {
+                grid-template-columns: 1fr;
+            }
+
+            .full-card {
+                grid-column: auto;
+            }
+
+            .welcome h1 {
+                font-size: 28px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+
+                <h2>
+                    Skill<span>Voro</span>
+                </h2>
+
+                <p>
+                    Learn. Build. Achieve.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="index.html#courses">
+                Courses
+            </a>
+
+            <a href="index.html#paths">
+                Learning Paths
+            </a>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <!-- SKILLS LINK -->
+            <a href="skills.html">
+                Skills
+            </a>
+
+            <!-- OPPORTUNITIES LINK -->
+            <a href="opportunities.html">
+                Opportunities
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= DASHBOARD ================= -->
+
+    <main class="dashboard">
+
+
+        <section class="welcome">
+
+            <h1>
+                Welcome to Your Dashboard 👋
+            </h1>
+
+            <p>
+                Track your learning progress and achievements.
+            </p>
+
+        </section>
+
+
+        <section class="dashboard-grid">
+
+
+            <!-- ================= PYTHON COURSE ================= -->
+
+            <div class="dashboard-card">
+
+                <div class="icon">
+                    🐍
+                </div>
+
+                <h3>
+                    Python Beginner Course
+                </h3>
+
+                <p id="pythonLessonsCompleted">
+                    0 / 10 lessons completed
+                </p>
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress-fill"
+                        id="pythonProgressFill">
+                    </div>
+
+                </div>
+
+                <p>
+
+                    <strong
+                        class="completed"
+                        id="pythonProgressText">
+
+                        0% Completed
+
+                    </strong>
+
+                </p>
+
+
+                <div class="dashboard-buttons">
+
+                    <a href="python.html">
+                        View Python Course
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= QUIZ ================= -->
+
+            <div class="dashboard-card">
+
+                <div class="icon">
+                    📝
+                </div>
+
+                <h3>
+                    Final Quiz
+                </h3>
+
+                <p>
+                    Your Score
+                </p>
+
+                <h2
+                    class="score"
+                    id="quizScore">
+
+                    Not Attempted
+
+                </h2>
+
+                <p
+                    class="completed"
+                    id="quizStatus">
+
+                    Complete the quiz
+
+                </p>
+
+            </div>
+
+
+            <!-- ================= MINI PROJECT ================= -->
+
+            <div class="dashboard-card">
+
+                <div class="icon">
+                    🧮
+                </div>
+
+                <h3>
+                    Mini Project
+                </h3>
+
+                <p>
+                    Student Marks Calculator
+                </p>
+
+                <p class="completed">
+                    Completed ✅
+                </p>
+
+                <div class="dashboard-buttons">
+
+                    <a href="python-mini-project.html">
+                        View Project
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= SKILLS ================= -->
+
+            <div class="dashboard-card skills-card">
+
+                <div class="icon">
+                    💡
+                </div>
+
+                <h3>
+                    Skills Acquired
+                </h3>
+
+                <p>
+                    Skills you have learned through your courses.
+                </p>
+
+
+                <div class="skills-list">
+
+                    <div class="skill-item">
+                        🐍 Python
+                    </div>
+
+                    <div class="skill-item">
+                        💻 C Programming
+                    </div>
+
+                    <div class="skill-item">
+                        🌐 HTML & CSS
+                    </div>
+
+                    <div class="skill-item">
+                        ☕ Java
+                    </div>
+
+                    <div class="skill-item">
+                        ⚡ JavaScript
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= ACHIEVEMENTS ================= -->
+
+            <div class="dashboard-card achievements-card">
+
+                <div class="icon">
+                    🏆
+                </div>
+
+                <h3>
+                    Achievements
+                </h3>
+
+                <p>
+                    Your learning milestones and accomplishments.
+                </p>
+
+
+                <div class="achievements-list">
+
+
+                    <div class="achievement-item">
+
+                        <div class="achievement-icon">
+                            🐍
+                        </div>
+
+                        <div>
+
+                            <h4>
+                                Python Learner
+                            </h4>
+
+                            <p>
+                                Completed all 10 Python lessons.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="achievement-item">
+
+                        <div class="achievement-icon">
+                            📝
+                        </div>
+
+                        <div>
+
+                            <h4>
+                                Quiz Master
+                            </h4>
+
+                            <p>
+                                Scored 10 / 10 in the final quiz.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="achievement-item">
+
+                        <div class="achievement-icon">
+                            🧮
+                        </div>
+
+                        <div>
+
+                            <h4>
+                                Project Builder
+                            </h4>
+
+                            <p>
+                                Completed the Student Marks Calculator.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="achievement-item">
+
+                        <div class="achievement-icon">
+                            🎓
+                        </div>
+
+                        <div>
+
+                            <h4>
+                                Course Graduate
+                            </h4>
+
+                            <p>
+                                Completed the Python Beginner Course.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= CERTIFICATE ================= -->
+
+            <div class="dashboard-card full-card certificate-card">
+
+                <div class="icon">
+                    🎓
+                </div>
+
+                <h3>
+                    Your Certificate
+                </h3>
+
+                <p id="certificateMessage">
+
+                    Complete all 10 Python lessons
+                    to unlock your certificate.
+
+                </p>
+
+
+                <div class="dashboard-buttons">
+
+                    <a
+                        href="python-certificate.html"
+                        id="certificateButton"
+                        style="display: none;">
+
+                        🎓 View Certificate
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 SkillVoro. Learn. Build. Achieve.
+        </p>
+
+    </footer>
+
+
+    <!-- ================= DASHBOARD JAVASCRIPT ================= -->
+
+    <script>
+
+
+        /* ==============================
+           PYTHON COURSE PROGRESS
+           ============================== */
+
+        const totalPythonLessons = 10;
+
+        let completedPythonLessons = 0;
+
+
+        for (
+            let i = 1;
+            i <= totalPythonLessons;
+            i++
+        ) {
+
+            if (
+                localStorage.getItem(
+                    "pythonLesson" + i + "Completed"
+                ) === "true"
+            ) {
+
+                completedPythonLessons++;
+
+            }
+
+        }
+
+
+        const pythonProgress = Math.round(
+            (completedPythonLessons /
+            totalPythonLessons) * 100
+        );
+
+
+        document.getElementById(
+            "pythonLessonsCompleted"
+        ).textContent =
+
+            completedPythonLessons +
+            " / " +
+            totalPythonLessons +
+            " lessons completed";
+
+
+        document.getElementById(
+            "pythonProgressFill"
+        ).style.width =
+
+            pythonProgress + "%";
+
+
+        document.getElementById(
+            "pythonProgressText"
+        ).textContent =
+
+            pythonProgress + "% Completed";
+
+
+        /* ==============================
+           QUIZ SCORE
+           ============================== */
+
+        const savedQuizScore =
+            localStorage.getItem("pythonQuizScore");
+
+
+        const quizScore =
+            document.getElementById("quizScore");
+
+
+        const quizStatus =
+            document.getElementById("quizStatus");
+
+
+        if (savedQuizScore !== null) {
+
+            quizScore.textContent =
+                savedQuizScore + " / 10 🎉";
+
+
+            if (Number(savedQuizScore) >= 8) {
+
+                quizStatus.textContent =
+                    "Passed ✅";
+
+            }
+
+            else {
+
+                quizStatus.textContent =
+                    "Try Again 📚";
+
+            }
+
+        }
+
+
+        /* ==============================
+           CERTIFICATE STATUS
+           ============================== */
+
+        const certificateMessage =
+            document.getElementById(
+                "certificateMessage"
+            );
+
+
+        const certificateButton =
+            document.getElementById(
+                "certificateButton"
+            );
+
+
+        if (
+            completedPythonLessons ===
+            totalPythonLessons
+        ) {
+
+            certificateMessage.textContent =
+                "Congratulations! You successfully completed the Python Beginner Course. 🎉";
+
+
+            certificateButton.style.display =
+                "inline-block";
+
+        }
+
+        else {
+
+            certificateMessage.textContent =
+                "Complete all 10 Python lessons to unlock your certificate.";
+
+
+            certificateButton.style.display =
+                "none";
+
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>

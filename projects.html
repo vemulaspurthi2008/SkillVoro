@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .projects-page {
+            padding: 50px 8%;
+        }
+
+        .projects-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .projects-heading h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .projects-heading p {
+            color: #666;
+            font-size: 17px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 28px 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .project-icon {
+            font-size: 45px;
+            margin-bottom: 12px;
+        }
+
+        .project-card h2 {
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .project-level {
+            margin: 15px 0;
+            color: #444;
+        }
+
+        .project-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #4f46e5;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .project-btn:hover {
+            background: #3730a3;
+        }
+
+        .project-info {
+            margin-top: 50px;
+            padding: 35px;
+            background: #f5f7ff;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .project-info h2 {
+            margin-bottom: 12px;
+        }
+
+        .project-info p {
+            color: #666;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                SkillVoro
+                <span>Learn. Build. Achieve.</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="python.html">Courses</a></li>
+                <li><a href="#">Learning Paths</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="opportunities.html">Opportunities</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="login.html" class="register-btn">Register</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- PROJECTS -->
+    <main class="projects-page">
+
+        <div class="projects-heading">
+            <h1>💻 Projects</h1>
+
+            <p>
+                Build practical projects and improve your
+                programming and problem-solving skills.
+            </p>
+        </div>
+
+
+        <div class="projects-grid">
+
+            <!-- PROJECT 1 -->
+            <div class="project-card">
+
+                <div class="project-icon">🐍</div>
+
+                <h2>Student Marks Calculator</h2>
+
+                <p>
+                    Create a Python program that calculates
+                    total marks and average marks of a student.
+                </p>
+
+                <div class="project-level">
+                    🎯 Level: Beginner
+                </div>
+
+                <a href="python-mini-project.html" class="project-btn">
+                    View Project
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="project-card">
+
+                <div class="project-icon">🌐</div>
+
+                <h2>Personal Portfolio</h2>
+
+                <p>
+                    Build a personal portfolio website using
+                    HTML and CSS to showcase your skills.
+                </p>
+
+                <div class="project-level">
+                    🎯 Level: Beginner
+                </div>
+
+                <a href="#" class="project-btn">
+                    Start Project
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+            <div class="project-card">
+
+                <div class="project-icon">☕</div>
+
+                <h2>Java Student Management</h2>
+
+                <p>
+                    Create a simple Java program to manage
+                    student information and records.
+                </p>
+
+                <div class="project-level">
+                    🎯 Level: Intermediate
+                </div>
+
+                <a href="#" class="project-btn">
+                    Start Project
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 4 -->
+            <div class="project-card">
+
+                <div class="project-icon">🤖</div>
+
+                <h2>AI Prediction Project</h2>
+
+                <p>
+                    Explore a beginner-friendly machine learning
+                    project that makes simple predictions from data.
+                </p>
+
+                <div class="project-level">
+                    🎯 Level: Intermediate
+                </div>
+
+                <a href="#" class="project-btn">
+                    Start Project
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 5 -->
+            <div class="project-card">
+
+                <div class="project-icon">🗄️</div>
+
+                <h2>Database Management System</h2>
+
+                <p>
+                    Design a simple database and practice
+                    SQL queries for storing and managing data.
+                </p>
+
+                <div class="project-level">
+                    🎯 Level: Intermediate
+                </div>
+
+                <a href="#" class="project-btn">
+                    Start Project
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 6 -->
+            <div class="project-card">
+
+                <div class="project-icon">📱</div>
+
+                <h2>To-Do List</h2>
+
+                <p>
+                    Build a simple task management project using
+                    HTML, CSS and JavaScript.
+                </p>
+
+                <div class="project-level">
+                    🎯 Level: Beginner
+                </div>
+
+                <a href="#" class="project-btn">
+                    Start Project
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT INFORMATION -->
+        <section class="project-info">
+
+            <h2>🚀 Build Your Skills Through Projects</h2>
+
+            <p>
+                Projects help you apply what you learn,
+                practice programming and create work that
+                you can showcase in your portfolio.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SkillVoro. Learn. Build. Achieve.</p>
+    </footer>
+
+</body>
+</html>

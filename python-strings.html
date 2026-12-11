@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Strings | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+                <h2>Skill<span>Voro</span></h2>
+                <p>Learn. Build. Achieve.</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LESSON -->
+
+    <section class="lesson-page">
+
+        <h1>Python Strings</h1>
+
+        <p>
+            A string is a sequence of characters used to store text.
+        </p>
+
+
+        <!-- CREATING STRING -->
+
+        <h2>1. Creating a String</h2>
+
+        <p>
+            Strings can be written using single quotes or double quotes.
+        </p>
+
+        <pre>
+name = "Spurthi"
+
+print(name)
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+Spurthi
+        </pre>
+
+
+        <!-- STRING INDEXING -->
+
+        <h2>2. Accessing Characters</h2>
+
+        <p>
+            Each character in a string has an index.
+            The first character starts at index <b>0</b>.
+        </p>
+
+        <pre>
+name = "Python"
+
+print(name[0])
+print(name[1])
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+P
+y
+        </pre>
+
+
+        <!-- STRING LENGTH -->
+
+        <h2>3. Finding String Length</h2>
+
+        <p>
+            The <b>len()</b> function tells us the number of characters
+            in a string.
+        </p>
+
+        <pre>
+name = "Python"
+
+print(len(name))
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+6
+        </pre>
+
+
+        <!-- UPPER LOWER -->
+
+        <h2>4. Changing Letter Case</h2>
+
+        <p>
+            Python provides <b>upper()</b> and <b>lower()</b>
+            methods to change the case of a string.
+        </p>
+
+        <pre>
+name = "Python"
+
+print(name.upper())
+print(name.lower())
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+PYTHON
+python
+        </pre>
+
+
+        <!-- CONCATENATION -->
+
+        <h2>5. Joining Strings</h2>
+
+        <p>
+            We can join two strings using the <b>+</b> operator.
+        </p>
+
+        <pre>
+first = "Edu"
+second = "Nova"
+
+result = first + second
+
+print(result)
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+SkillVoro
+        </pre>
+
+
+        <!-- PRACTICE -->
+
+        <h2>6. Practice Question 📝</h2>
+
+        <p>
+            Create a string containing your name and print:
+            your name, its length, and your name in uppercase.
+        </p>
+
+
+        <!-- COMPLETE LESSON -->
+
+        <button id="completeLesson">
+            ✅ Mark Lesson as Complete
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <a href="python-tuples-dictionaries.html" class="secondary-btn">
+                ← Previous
+            </a>
+
+            <a href="python-mini-project.html" class="primary-btn">
+                Next →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LESSON COMPLETION SCRIPT -->
+
+    <script>
+
+        const completeLessonButton =
+            document.getElementById("completeLesson");
+
+        completeLessonButton.addEventListener("click", function () {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+            localStorage.setItem(
+                "pythonLesson9Completed",
+                "true"
+            );
+
+            alert("Lesson 9 completed successfully! 🎉");
+
+        });
+
+
+        if (
+            localStorage.getItem("pythonLesson9Completed")
+            === "true"
+        ) {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

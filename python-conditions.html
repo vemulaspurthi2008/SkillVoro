@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Conditional Statements | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+                <h2>Skill<span>Voro</span></h2>
+                <p>Learn. Build. Achieve.</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LESSON -->
+
+    <section class="lesson-page">
+
+        <h1>Python Conditional Statements</h1>
+
+        <p>
+            Conditional statements are used to make decisions
+            in a Python program.
+        </p>
+
+
+        <!-- IF -->
+
+        <h2>1. if Statement</h2>
+
+        <p>
+            The <b>if</b> statement executes a block of code
+            when a condition is true.
+        </p>
+
+        <pre>
+age = 18
+
+if age >= 18:
+    print("You are eligible to vote")
+        </pre>
+
+
+        <!-- ELSE -->
+
+        <h2>2. else Statement</h2>
+
+        <p>
+            The <b>else</b> statement executes when the
+            if condition is false.
+        </p>
+
+        <pre>
+age = 15
+
+if age >= 18:
+    print("You can vote")
+else:
+    print("You cannot vote")
+        </pre>
+
+
+        <!-- ELIF -->
+
+        <h2>3. elif Statement</h2>
+
+        <p>
+            The <b>elif</b> statement is used to check
+            another condition.
+        </p>
+
+        <pre>
+marks = 75
+
+if marks >= 90:
+    print("Grade A")
+elif marks >= 60:
+    print("Grade B")
+else:
+    print("Grade C")
+        </pre>
+
+
+        <!-- PRACTICE -->
+
+        <h2>4. Practice Question 📝</h2>
+
+        <p>
+            Write a Python program to check whether a number
+            is positive, negative, or zero.
+        </p>
+
+
+        <!-- COMPLETE LESSON BUTTON -->
+
+        <button id="completeLesson">
+            ✅ Mark Lesson as Complete
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <a href="python-operators.html" class="secondary-btn">
+                ← Previous
+            </a>
+
+            <a href="python-loops.html" class="primary-btn">
+                Next →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LESSON COMPLETION SCRIPT -->
+
+    <script>
+
+        const completeLessonButton =
+            document.getElementById("completeLesson");
+
+        completeLessonButton.addEventListener("click", function () {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+            localStorage.setItem(
+                "pythonLesson4Completed",
+                "true"
+            );
+
+            alert("Lesson 4 completed successfully! 🎉");
+
+        });
+
+
+        // Keep completed status after refreshing
+
+        if (
+            localStorage.getItem("pythonLesson4Completed")
+            === "true"
+        ) {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

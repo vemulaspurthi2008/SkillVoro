@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Python Certificate | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        .certificate-details {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin: 25px 0;
+        }
+
+        .certificate-details p {
+            margin: 5px;
+        }
+
+        .certificate-achievements {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 25px 0;
+        }
+
+        .achievement-box {
+            background: #f5f7ff;
+            padding: 15px 20px;
+            border-radius: 10px;
+            min-width: 150px;
+        }
+
+        .achievement-box strong {
+            display: block;
+            color: #4f46e5;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .student-name {
+            font-size: 30px;
+            font-weight: bold;
+            color: #4f46e5;
+            margin: 15px 0;
+        }
+
+        .certificate-actions {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        @media print {
+
+            .navbar,
+            footer,
+            .certificate-actions {
+                display: none;
+            }
+
+            body {
+                background: white;
+            }
+
+            .certificate-page {
+                margin: 0;
+            }
+
+            .certificate {
+                box-shadow: none;
+                border: 3px solid #4f46e5;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+
+                <h2>
+                    Skill<span>Voro</span>
+                </h2>
+
+                <p>
+                    Learn. Build. Achieve.
+                </p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- CERTIFICATE -->
+
+    <section class="certificate-page">
+
+        <div class="certificate">
+
+
+            <div class="certificate-logo">
+                🎓
+            </div>
+
+
+            <h2>
+                SkillVoro
+            </h2>
+
+
+            <p>
+                Learn. Build. Achieve.
+            </p>
+
+
+            <div class="certificate-content">
+
+
+                <h1>
+                    Certificate of Completion
+                </h1>
+
+
+                <p>
+                    This certificate is proudly presented to
+                </p>
+
+
+                <div class="student-name">
+                    Spurthi
+                </div>
+
+
+                <p>
+                    for successfully completing the
+                </p>
+
+
+                <h2>
+                    Python Beginner Course
+                </h2>
+
+
+                <p>
+                    The learner has successfully completed
+                    the course requirements and demonstrated
+                    knowledge of Python programming.
+                </p>
+
+
+                <!-- ACHIEVEMENTS -->
+
+                <div class="certificate-achievements">
+
+
+                    <div class="achievement-box">
+
+                        <strong id="lessonResult">
+                            10 / 10
+                        </strong>
+
+                        Lessons Completed
+
+                    </div>
+
+
+                    <div class="achievement-box">
+
+                        <strong id="quizResult">
+                            10 / 10
+                        </strong>
+
+                        Quiz Score
+
+                    </div>
+
+
+                    <div class="achievement-box">
+
+                        <strong>
+                            ✅ Completed
+                        </strong>
+
+                        Mini Project
+
+                    </div>
+
+
+                </div>
+
+
+                <!-- DETAILS -->
+
+                <div class="certificate-details">
+
+
+                    <p>
+
+                        <strong>
+                            Course
+                        </strong>
+
+                        <br>
+
+                        Python Programming
+
+                    </p>
+
+
+                    <p>
+
+                        <strong>
+                            Year
+                        </strong>
+
+                        <br>
+
+                        2026
+
+                    </p>
+
+
+                </div>
+
+
+                <!-- ACTIONS -->
+
+                <div class="certificate-actions">
+
+
+                    <a
+                        href="python.html"
+                        class="course-btn">
+
+                        ← Back to Course
+
+                    </a>
+
+
+                    <button
+                        onclick="window.print()"
+                        class="course-btn">
+
+                        🖨️ Print Certificate
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 SkillVoro. Learn. Build. Achieve.
+        </p>
+
+    </footer>
+
+
+    <!-- CERTIFICATE DATA -->
+
+    <script>
+
+
+        /* ==========================
+           LESSON PROGRESS
+           ========================== */
+
+        const totalLessons = 10;
+
+        let completedLessons = 0;
+
+
+        for (
+            let i = 1;
+            i <= totalLessons;
+            i++
+        ) {
+
+            if (
+                localStorage.getItem(
+                    "pythonLesson" + i + "Completed"
+                ) === "true"
+            ) {
+
+                completedLessons++;
+
+            }
+
+        }
+
+
+        document.getElementById(
+            "lessonResult"
+        ).textContent =
+            completedLessons +
+            " / " +
+            totalLessons;
+
+
+        /* ==========================
+           QUIZ SCORE
+           ========================== */
+
+        const savedQuizScore =
+            localStorage.getItem(
+                "pythonQuizScore"
+            );
+
+
+        if (savedQuizScore !== null) {
+
+            document.getElementById(
+                "quizResult"
+            ).textContent =
+                savedQuizScore +
+                " / 10";
+
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Internships | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+        }
+
+        .internship-container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .page-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-heading h1 {
+            font-size: 38px;
+            color: #222;
+            margin-bottom: 10px;
+        }
+
+        .page-heading p {
+            font-size: 17px;
+            color: #666;
+        }
+
+        .internship-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .internship-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .internship-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .internship-icon {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        .internship-card h2 {
+            color: #222;
+            margin-bottom: 10px;
+        }
+
+        .internship-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .details {
+            margin: 15px 0;
+            color: #444;
+        }
+
+        .details span {
+            display: block;
+            margin: 7px 0;
+        }
+
+        .apply-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #4f46e5;
+            color: white;
+            padding: 11px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .apply-btn:hover {
+            background: #3730a3;
+        }
+
+        .internship-info {
+            margin-top: 50px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+        }
+
+        .internship-info h2 {
+            color: #222;
+        }
+
+        .internship-info p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .page-heading h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            SkillVoro
+            <span>Learn. Build. Achieve.</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#courses">Courses</a>
+            <a href="index.html#paths">Learning Paths</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="skills.html">Skills</a>
+            <a href="opportunities.html">Opportunities</a>
+        </div>
+
+    </nav>
+
+
+    <!-- INTERNSHIPS -->
+    <div class="internship-container">
+
+        <div class="page-heading">
+            <h1>💼 Internship Opportunities</h1>
+
+            <p>
+                Explore internship opportunities and gain real-world
+                experience with SkillVoro.
+            </p>
+        </div>
+
+
+        <div class="internship-grid">
+
+            <!-- INTERNSHIP 1 -->
+            <div class="internship-card">
+
+                <div class="internship-icon">💻</div>
+
+                <h2>Web Development Intern</h2>
+
+                <p>
+                    Work on websites and learn practical
+                    HTML, CSS and JavaScript skills.
+                </p>
+
+                <div class="details">
+                    <span>📍 Location: Remote</span>
+                    <span>⏳ Duration: 2 Months</span>
+                    <span>🎯 Level: Beginner</span>
+                </div>
+
+                <a href="#" class="apply-btn">
+                    Apply Now
+                </a>
+
+            </div>
+
+
+            <!-- INTERNSHIP 2 -->
+            <div class="internship-card">
+
+                <div class="internship-icon">🐍</div>
+
+                <h2>Python Developer Intern</h2>
+
+                <p>
+                    Practice Python programming and work on
+                    beginner-friendly development projects.
+                </p>
+
+                <div class="details">
+                    <span>📍 Location: Remote</span>
+                    <span>⏳ Duration: 3 Months</span>
+                    <span>🎯 Level: Beginner</span>
+                </div>
+
+                <a href="#" class="apply-btn">
+                    Apply Now
+                </a>
+
+            </div>
+
+
+            <!-- INTERNSHIP 3 -->
+            <div class="internship-card">
+
+                <div class="internship-icon">🤖</div>
+
+                <h2>AI & ML Intern</h2>
+
+                <p>
+                    Explore machine learning concepts and
+                    work with basic AI projects.
+                </p>
+
+                <div class="details">
+                    <span>📍 Location: Hybrid</span>
+                    <span>⏳ Duration: 3 Months</span>
+                    <span>🎯 Level: Intermediate</span>
+                </div>
+
+                <a href="#" class="apply-btn">
+                    Apply Now
+                </a>
+
+            </div>
+
+
+            <!-- INTERNSHIP 4 -->
+            <div class="internship-card">
+
+                <div class="internship-icon">📊</div>
+
+                <h2>Data Analytics Intern</h2>
+
+                <p>
+                    Learn how to work with data and create
+                    useful insights using programming tools.
+                </p>
+
+                <div class="details">
+                    <span>📍 Location: Remote</span>
+                    <span>⏳ Duration: 2 Months</span>
+                    <span>🎯 Level: Beginner</span>
+                </div>
+
+                <a href="#" class="apply-btn">
+                    Apply Now
+                </a>
+
+            </div>
+
+
+            <!-- INTERNSHIP 5 -->
+            <div class="internship-card">
+
+                <div class="internship-icon">☕</div>
+
+                <h2>Java Developer Intern</h2>
+
+                <p>
+                    Improve Java programming skills by working
+                    on practical software development tasks.
+                </p>
+
+                <div class="details">
+                    <span>📍 Location: Hybrid</span>
+                    <span>⏳ Duration: 3 Months</span>
+                    <span>🎯 Level: Intermediate</span>
+                </div>
+
+                <a href="#" class="apply-btn">
+                    Apply Now
+                </a>
+
+            </div>
+
+
+            <!-- INTERNSHIP 6 -->
+            <div class="internship-card">
+
+                <div class="internship-icon">🔐</div>
+
+                <h2>Cyber Security Intern</h2>
+
+                <p>
+                    Learn basic cyber security concepts and
+                    understand practical security techniques.
+                </p>
+
+                <div class="details">
+                    <span>📍 Location: Remote</span>
+                    <span>⏳ Duration: 2 Months</span>
+                    <span>🎯 Level: Beginner</span>
+                </div>
+
+                <a href="#" class="apply-btn">
+                    Apply Now
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- INFORMATION SECTION -->
+
+        <div class="internship-info">
+
+            <h2>🚀 Why Choose an Internship?</h2>
+
+            <p>
+                Internships help students gain practical experience,
+                improve technical skills, build projects and prepare
+                for future career opportunities.
+            </p>
+
+            <p>
+                Start learning with SkillVoro and build the skills
+                you need for your career.
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

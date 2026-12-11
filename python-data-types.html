@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Python - Data Types | SkillVoro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="lesson-page">
+
+        <h1>🐍 Python Lesson 2: Data Types</h1>
+
+        <h2>What are Data Types?</h2>
+
+        <p>
+            Data types tell Python what kind of value a variable stores.
+        </p>
+
+        <h2>Common Python Data Types</h2>
+
+        <ul>
+            <li><b>int</b> - Whole numbers</li>
+            <li><b>float</b> - Decimal numbers</li>
+            <li><b>str</b> - Text or characters</li>
+            <li><b>bool</b> - True or False</li>
+            <li><b>list</b> - Collection of values</li>
+        </ul>
+
+        <h2>Example</h2>
+
+        <pre>
+age = 18
+marks = 85.5
+name = "Spurthi"
+passed = True
+        </pre>
+
+        <h2>Remember</h2>
+
+        <p>
+            Python automatically identifies the data type of a value.
+        </p>
+
+        <h2>Practice Question</h2>
+
+        <p>
+            Write a Python program to store your name, age and marks.
+        </p>
+
+        <button id="completeLesson">
+            ✅ Mark Lesson as Complete
+        </button>
+
+        <div class="lesson-navigation">
+
+            <a href="python-variables.html" class="course-btn">
+                ← Previous Lesson
+            </a>
+
+            <a href="python-operators.html" class="primary-btn">
+                Next →
+            </a>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        const completeLessonButton =
+            document.getElementById("completeLesson");
+
+        completeLessonButton.addEventListener("click", function () {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+            localStorage.setItem(
+                "pythonLesson2Completed",
+                "true"
+            );
+
+            alert("Lesson 2 completed successfully! 🎉");
+
+        });
+
+
+        // Keep completed status after refreshing
+
+        if (
+            localStorage.getItem("pythonLesson2Completed")
+            === "true"
+        ) {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

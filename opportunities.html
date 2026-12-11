@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Opportunities | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .opportunities-page {
+            padding: 50px 8%;
+        }
+
+        .opportunities-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .opportunities-heading h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .opportunities-heading p {
+            color: #666;
+            font-size: 17px;
+        }
+
+        .opportunities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .opportunity-card {
+            background: white;
+            padding: 30px 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .opportunity-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .opportunity-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .opportunity-card h2 {
+            margin-bottom: 12px;
+        }
+
+        .opportunity-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .opportunity-btn {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 10px 20px;
+            background: #4f46e5;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .opportunity-btn:hover {
+            opacity: 0.9;
+        }
+
+        .career-section {
+            margin-top: 55px;
+            text-align: center;
+            padding: 35px;
+            background: #f5f7ff;
+            border-radius: 15px;
+        }
+
+        .career-section h2 {
+            margin-bottom: 12px;
+        }
+
+        .career-section p {
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                SkillVoro
+                <span>Learn. Build. Achieve.</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="python.html">Courses</a></li>
+                <li><a href="#">Learning Paths</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="opportunities.html">Opportunities</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="login.html" class="register-btn">Register</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- OPPORTUNITIES -->
+    <main class="opportunities-page">
+
+        <div class="opportunities-heading">
+            <h1>💼 Opportunities</h1>
+
+            <p>
+                Explore opportunities that can help you
+                learn, practice and grow your career.
+            </p>
+        </div>
+
+
+        <div class="opportunities-grid">
+
+            <!-- INTERNSHIPS -->
+            <div class="opportunity-card">
+
+                <div class="opportunity-icon">🎓</div>
+
+                <h2>Internships</h2>
+
+                <p>
+                    Gain practical experience by working on
+                    real-world projects and industry tasks.
+                </p>
+
+                <!-- CHANGED -->
+                <a href="internships.html" class="opportunity-btn">
+                    Explore
+                </a>
+
+            </div>
+
+
+            <!-- PROJECTS -->
+            <div class="opportunity-card">
+
+                <div class="opportunity-icon">💻</div>
+
+                <h2>Projects</h2>
+
+                <p>
+                    Build projects to improve your programming
+                    skills and strengthen your portfolio.
+                </p>
+
+                <a href="#" class="opportunity-btn">
+                    Explore
+                </a>
+
+            </div>
+
+
+            <!-- CODING -->
+            <div class="opportunity-card">
+
+                <div class="opportunity-icon">🏆</div>
+
+                <h2>Coding Challenges</h2>
+
+                <p>
+                    Practice coding problems and improve your
+                    problem-solving abilities.
+                </p>
+
+                <a href="#" class="opportunity-btn">
+                    Practice
+                </a>
+
+            </div>
+
+
+            <!-- CERTIFICATIONS -->
+            <div class="opportunity-card">
+
+                <div class="opportunity-icon">📜</div>
+
+                <h2>Certifications</h2>
+
+                <p>
+                    Develop your knowledge and earn certificates
+                    that demonstrate your skills.
+                </p>
+
+                <a href="#" class="opportunity-btn">
+                    Explore
+                </a>
+
+            </div>
+
+
+            <!-- HACKATHONS -->
+            <div class="opportunity-card">
+
+                <div class="opportunity-icon">🚀</div>
+
+                <h2>Hackathons</h2>
+
+                <p>
+                    Participate in exciting challenges and
+                    collaborate with other learners.
+                </p>
+
+                <a href="#" class="opportunity-btn">
+                    Explore
+                </a>
+
+            </div>
+
+
+            <!-- CAREER -->
+            <div class="opportunity-card">
+
+                <div class="opportunity-icon">💼</div>
+
+                <h2>Career Preparation</h2>
+
+                <p>
+                    Prepare your resume, improve interview
+                    skills and get ready for your career.
+                </p>
+
+                <a href="#" class="opportunity-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CAREER SECTION -->
+        <section class="career-section">
+
+            <h2>🌟 Build Your Future With SkillVoro</h2>
+
+            <p>
+                Learn skills, complete projects, earn certificates
+                and prepare yourself for exciting career opportunities.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SkillVoro. Learn. Build. Achieve.</p>
+    </footer>
+
+</body>
+</html>

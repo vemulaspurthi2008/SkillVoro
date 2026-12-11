@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Programming | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .course-page {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .course-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .course-header h1 {
+            font-size: 40px;
+            margin: 15px 0;
+        }
+
+        .course-details {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .course-progress,
+        .lessons,
+        .course-goal {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 15px;
+            background: #e5e7eb;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            width: 100%;
+            height: 100%;
+            background: #22c55e;
+        }
+
+        .completed-text {
+            color: #16a34a;
+            font-weight: bold;
+        }
+
+        .lesson-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            margin: 15px 0;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+        }
+
+        .lesson-number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #6366f1;
+            min-width: 40px;
+        }
+
+        .lesson-card div {
+            flex: 1;
+        }
+
+        .lesson-card h3 {
+            margin: 0 0 8px;
+        }
+
+        .lesson-card p {
+            margin: 5px 0;
+        }
+
+        .course-btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #6366f1;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+
+        .course-btn:hover {
+            background: #4f46e5;
+        }
+
+        .course-goal {
+            text-align: center;
+        }
+
+        .goal-icon {
+            font-size: 45px;
+        }
+
+        .certificate-btn {
+            background: #16a34a;
+            margin-top: 10px;
+        }
+
+        .certificate-btn:hover {
+            background: #15803d;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+        }
+
+        @media (max-width: 700px) {
+
+            .lesson-card {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .course-header h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+
+                <h2>Skill<span>Voro</span></h2>
+
+                <p>Learn. Build. Achieve.</p>
+
+            </div>
+
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="index.html#courses">Courses</a>
+
+            <a href="index.html#paths">Learning Paths</a>
+
+            <a href="dashboard.html">Dashboard</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PYTHON COURSE -->
+
+    <main class="course-page">
+
+        <div class="course-header">
+
+            <p>PROGRAMMING COURSE</p>
+
+            <h1>🐍 Python Programming</h1>
+
+            <p>
+                Learn Python from the basics and develop practical
+                programming skills through lessons, practice and projects.
+            </p>
+
+            <div class="course-details">
+
+                <span>🟢 Beginner</span>
+                <span>📚 10 Lessons</span>
+                <span>⏱️ 6 Hours</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROGRESS -->
+
+        <div class="course-progress">
+
+            <h2>Your Progress</h2>
+
+           <p class="completed-text" id="progressText">
+    0% completed
+</p>
+
+<div class="progress-bar">
+
+    <div
+        class="progress-fill"
+        id="progressFill">
+    </div>
+
+</div>
+        </div>
+
+
+        <!-- LESSONS -->
+
+        <div class="lessons">
+
+            <h2>Python Course Lessons</h2>
+
+            <p>
+                Complete each lesson to continue your learning journey.
+            </p>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">01</span>
+
+                <div>
+
+                    <h3>Introduction to Python</h3>
+
+                    <p>
+                        Learn what Python is, where it is used,
+                        and write your first Python program.
+                    </p>
+
+                    <small>⏱️ 25 minutes</small>
+
+                </div>
+
+                <a href="python-lesson1.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">02</span>
+
+                <div>
+
+                    <h3>Variables and Data Types</h3>
+
+                    <p>
+                        Learn how to store information and understand
+                        Python's basic data types.
+                    </p>
+
+                    <small>⏱️ 30 minutes</small>
+
+                </div>
+
+                <a href="python-data-types.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">03</span>
+
+                <div>
+
+                    <h3>Operators</h3>
+
+                    <p>
+                        Learn arithmetic, comparison and logical
+                        operators in Python.
+                    </p>
+
+                    <small>⏱️ 30 minutes</small>
+
+                </div>
+
+                <a href="python-operators.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">04</span>
+
+                <div>
+
+                    <h3>Conditional Statements</h3>
+
+                    <p>
+                        Learn how to make decisions using
+                        if, elif and else.
+                    </p>
+
+                    <small>⏱️ 35 minutes</small>
+
+                </div>
+
+                <a href="python-conditions.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">05</span>
+
+                <div>
+
+                    <h3>Loops</h3>
+
+                    <p>
+                        Learn how to repeat tasks using
+                        for and while loops.
+                    </p>
+
+                    <small>⏱️ 40 minutes</small>
+
+                </div>
+
+                <a href="python-loops.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">06</span>
+
+                <div>
+
+                    <h3>Functions</h3>
+
+                    <p>
+                        Learn how to create reusable blocks
+                        of Python code.
+                    </p>
+
+                    <small>⏱️ 35 minutes</small>
+
+                </div>
+
+                <a href="python-functions.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">07</span>
+
+                <div>
+
+                    <h3>Lists</h3>
+
+                    <p>
+                        Learn how to store and manage
+                        collections of data using lists.
+                    </p>
+
+                    <small>⏱️ 40 minutes</small>
+
+                </div>
+
+                <a href="python-lists.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">08</span>
+
+                <div>
+
+                    <h3>Dictionaries</h3>
+
+                    <p>
+                        Learn how to store data using
+                        key-value pairs.
+                    </p>
+
+                    <small>⏱️ 30 minutes</small>
+
+                </div>
+
+                <a href="python-tuples-dictionaries.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">09</span>
+
+                <div>
+
+                    <h3>Strings</h3>
+
+                    <p>
+                        Learn how to create, access and
+                        work with strings in Python.
+                    </p>
+
+                    <small>⏱️ 35 minutes</small>
+
+                </div>
+
+                <a href="python-strings.html" class="course-btn">
+                    Start Lesson
+                </a>
+
+            </div>
+
+
+            <div class="lesson-card">
+
+                <span class="lesson-number">10</span>
+
+                <div>
+
+                    <h3>Python Mini Project</h3>
+
+                    <p>
+                        Use what you learned to build
+                        your first Python project.
+                    </p>
+
+                    <small>⏱️ 60 minutes</small>
+
+                </div>
+
+                <a href="python-mini-project.html" class="course-btn">
+                    Start Project
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FINAL QUIZ AND CERTIFICATE -->
+
+        <div class="course-goal">
+
+            <div class="goal-icon">
+                🎯
+            </div>
+
+            <h2>Your Goal</h2>
+
+            <p>
+                Complete all 10 lessons, pass the final quiz
+                and build the mini project to complete the
+                Python course.
+            </p>
+
+
+            <!-- QUIZ -->
+
+            <a href="python-quiz.html" class="course-btn">
+
+                📝 Take Python Quiz
+
+            </a>
+
+
+            <br><br>
+
+
+            <!-- CERTIFICATE -->
+
+            <a href="python-certificate.html"
+               class="course-btn certificate-btn">
+
+                🎓 View Certificate
+
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 SkillVoro. Learn. Build. Achieve.
+        </p>
+
+    </footer>
+<script>
+
+const totalLessons = 10;
+
+let completedLessons = 0;
+
+for (let i = 1; i <= totalLessons; i++) {
+
+    if (
+        localStorage.getItem("pythonLesson" + i + "Completed")
+        === "true"
+    ) {
+        completedLessons++;
+    }
+
+}
+
+const progress =
+    Math.round((completedLessons / totalLessons) * 100);
+
+document.getElementById("progressText").textContent =
+    progress + "% completed";
+
+document.getElementById("progressFill").style.width =
+    progress + "%";
+
+</script>
+</body>
+
+</html>

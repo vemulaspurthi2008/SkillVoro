@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skills | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .skills-page {
+            padding: 50px 8%;
+        }
+
+        .skills-heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .skills-heading h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .skills-heading p {
+            font-size: 17px;
+            color: #666;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 30px 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .skill-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .skill-card h2 {
+            margin-bottom: 10px;
+        }
+
+        .skill-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .skill-status {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 7px 15px;
+            border-radius: 20px;
+            background: #eee;
+            font-size: 14px;
+        }
+
+        .completed {
+            background: #d4edda;
+            color: #155724;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                SkillVoro
+                <span>Learn. Build. Achieve.</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="python.html">Courses</a></li>
+                <li><a href="#">Learning Paths</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="#">Opportunities</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html" class="login-btn">Login</a>
+                <a href="login.html" class="register-btn">Register</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- SKILLS SECTION -->
+    <main class="skills-page">
+
+        <div class="skills-heading">
+            <h1>🚀 Skills</h1>
+
+            <p>
+                Build your technical skills and prepare yourself
+                for your future career.
+            </p>
+        </div>
+
+
+        <div class="skills-grid">
+
+            <!-- PYTHON -->
+            <div class="skill-card">
+
+                <div class="skill-icon">🐍</div>
+
+                <h2>Python</h2>
+
+                <p>
+                    Learn Python programming from the basics
+                    to practical programming concepts.
+                </p>
+
+                <span class="skill-status completed">
+                    Course Completed
+                </span>
+
+            </div>
+
+
+            <!-- C -->
+            <div class="skill-card">
+
+                <div class="skill-icon">💻</div>
+
+                <h2>C Programming</h2>
+
+                <p>
+                    Learn programming fundamentals, variables,
+                    loops, functions and arrays.
+                </p>
+
+                <span class="skill-status">
+                    Skill Available
+                </span>
+
+            </div>
+
+
+            <!-- HTML CSS -->
+            <div class="skill-card">
+
+                <div class="skill-icon">🌐</div>
+
+                <h2>HTML & CSS</h2>
+
+                <p>
+                    Learn how to create and design attractive
+                    websites using HTML and CSS.
+                </p>
+
+                <span class="skill-status">
+                    Skill Available
+                </span>
+
+            </div>
+
+
+            <!-- JAVA -->
+            <div class="skill-card">
+
+                <div class="skill-icon">☕</div>
+
+                <h2>Java</h2>
+
+                <p>
+                    Learn object-oriented programming and
+                    develop applications using Java.
+                </p>
+
+                <span class="skill-status">
+                    Skill Available
+                </span>
+
+            </div>
+
+
+            <!-- JAVASCRIPT -->
+            <div class="skill-card">
+
+                <div class="skill-icon">⚡</div>
+
+                <h2>JavaScript</h2>
+
+                <p>
+                    Learn JavaScript to add interaction and
+                    dynamic features to websites.
+                </p>
+
+                <span class="skill-status">
+                    Skill Available
+                </span>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SkillVoro. Learn. Build. Achieve.</p>
+    </footer>
+
+</body>
+</html>

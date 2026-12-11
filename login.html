@@ -1,0 +1,161 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+
+                <h2>Edu<span>Nova</span></h2>
+
+                <p>Learn. Build. Achieve.</p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LOGIN PAGE -->
+
+    <section class="register-page">
+
+        <div class="register-card">
+
+            <div class="register-icon">
+                🔐
+            </div>
+
+            <h1>Welcome Back!</h1>
+
+            <p>
+                Login to continue your SkillVoro learning journey.
+            </p>
+
+
+            <form id="loginForm">
+
+                <label>
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label>
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+
+                <button type="submit" class="primary-btn">
+                    Login
+                </button>
+
+            </form>
+
+
+            <p class="login-text">
+
+                Don't have an account?
+
+                <a href="register.html">
+                    Register
+                </a>
+
+            </p>
+
+
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOGIN SCRIPT -->
+
+    <script>
+
+        document
+            .getElementById("loginForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+
+                const email =
+                    document.getElementById("loginEmail").value;
+
+                const password =
+                    document.getElementById("loginPassword").value;
+
+
+                const savedEmail =
+                    localStorage.getItem("SkillVoroEmail");
+
+                const savedPassword =
+                    localStorage.getItem("SkillVoroPassword");
+
+
+                if (
+                    email === savedEmail &&
+                    password === savedPassword
+                ) {
+
+                    alert("Login successful! 🎉");
+
+                    window.location.href = "dashboard.html";
+
+                } else {
+
+                    alert(
+                        "Incorrect email or password. Please try again."
+                    );
+
+                }
+
+            });
+
+    </script>
+
+</body>
+
+</html>
+```

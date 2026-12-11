@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Functions | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+                <h2>Skill<span>Voro</span></h2>
+                <p>Learn. Build. Achieve.</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LESSON -->
+
+    <section class="lesson-page">
+
+        <h1>Python Functions</h1>
+
+        <p>
+            A function is a block of reusable code that performs
+            a specific task.
+        </p>
+
+
+        <!-- WHAT IS FUNCTION -->
+
+        <h2>1. What is a Function?</h2>
+
+        <p>
+            Functions help us organize our program and avoid
+            writing the same code again and again.
+        </p>
+
+
+        <!-- CREATE FUNCTION -->
+
+        <h2>2. Creating a Function</h2>
+
+        <p>
+            In Python, we use the <b>def</b> keyword to create a function.
+        </p>
+
+        <pre>
+def greet():
+    print("Hello, SkillVoro!")
+        </pre>
+
+
+        <!-- CALL FUNCTION -->
+
+        <h2>3. Calling a Function</h2>
+
+        <p>
+            To execute a function, we need to call it.
+        </p>
+
+        <pre>
+def greet():
+    print("Hello, SkillVoro!")
+
+greet()
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+Hello, SkillVoro!
+        </pre>
+
+
+        <!-- PARAMETERS -->
+
+        <h2>4. Function with Parameters</h2>
+
+        <p>
+            Parameters allow us to pass information to a function.
+        </p>
+
+        <pre>
+def greet(name):
+    print("Hello", name)
+
+greet("Spurthi")
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+Hello Spurthi
+        </pre>
+
+
+        <!-- RETURN -->
+
+        <h2>5. Returning a Value</h2>
+
+        <p>
+            A function can return a result using the
+            <b>return</b> statement.
+        </p>
+
+        <pre>
+def add(a, b):
+    return a + b
+
+result = add(10, 5)
+
+print(result)
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+15
+        </pre>
+
+
+        <!-- PRACTICE -->
+
+        <h2>6. Practice Question 📝</h2>
+
+        <p>
+            Write a Python function that takes two numbers
+            and returns their multiplication.
+        </p>
+
+
+        <!-- COMPLETE LESSON BUTTON -->
+
+        <button id="completeLesson">
+            ✅ Mark Lesson as Complete
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <a href="python-loops.html" class="secondary-btn">
+                ← Previous
+            </a>
+
+            <a href="python-lists.html" class="primary-btn">
+                Next →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LESSON COMPLETION SCRIPT -->
+
+    <script>
+
+        const completeLessonButton =
+            document.getElementById("completeLesson");
+
+        completeLessonButton.addEventListener("click", function () {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+            localStorage.setItem(
+                "pythonLesson6Completed",
+                "true"
+            );
+
+            alert("Lesson 6 completed successfully! 🎉");
+
+        });
+
+
+        // Keep completed status after refreshing
+
+        if (
+            localStorage.getItem("pythonLesson6Completed")
+            === "true"
+        ) {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

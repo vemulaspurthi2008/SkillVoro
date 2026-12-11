@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Lists | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+                <h2>Skill<span>Voro</span></h2>
+                <p>Learn. Build. Achieve.</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LESSON -->
+
+    <section class="lesson-page">
+
+        <h1>Python Lists</h1>
+
+        <p>
+            A list is used to store multiple values in a single variable.
+        </p>
+
+
+        <!-- CREATING LIST -->
+
+        <h2>1. Creating a List</h2>
+
+        <p>
+            Lists are created using square brackets <b>[ ]</b>.
+        </p>
+
+        <pre>
+fruits = ["Apple", "Banana", "Mango"]
+
+print(fruits)
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+['Apple', 'Banana', 'Mango']
+        </pre>
+
+
+        <!-- ACCESSING ITEMS -->
+
+        <h2>2. Accessing List Items</h2>
+
+        <p>
+            We can access list items using their index.
+            The first index is <b>0</b>.
+        </p>
+
+        <pre>
+fruits = ["Apple", "Banana", "Mango"]
+
+print(fruits[0])
+print(fruits[1])
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+Apple
+Banana
+        </pre>
+
+
+        <!-- ADD ITEM -->
+
+        <h2>3. Adding an Item</h2>
+
+        <p>
+            The <b>append()</b> method adds an item to the end of a list.
+        </p>
+
+        <pre>
+fruits = ["Apple", "Banana"]
+
+fruits.append("Mango")
+
+print(fruits)
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+['Apple', 'Banana', 'Mango']
+        </pre>
+
+
+        <!-- REMOVE ITEM -->
+
+        <h2>4. Removing an Item</h2>
+
+        <p>
+            The <b>remove()</b> method removes an item from a list.
+        </p>
+
+        <pre>
+fruits = ["Apple", "Banana", "Mango"]
+
+fruits.remove("Banana")
+
+print(fruits)
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+['Apple', 'Mango']
+        </pre>
+
+
+        <!-- LIST LENGTH -->
+
+        <h2>5. Finding List Length</h2>
+
+        <p>
+            The <b>len()</b> function tells us how many items
+            are present in a list.
+        </p>
+
+        <pre>
+fruits = ["Apple", "Banana", "Mango"]
+
+print(len(fruits))
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+3
+        </pre>
+
+
+        <!-- PRACTICE -->
+
+        <h2>6. Practice Question 📝</h2>
+
+        <p>
+            Create a list containing five student names and
+            print the first and last name.
+        </p>
+
+
+        <!-- COMPLETE LESSON BUTTON -->
+
+        <button id="completeLesson">
+            ✅ Mark Lesson as Complete
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <a href="python-functions.html" class="secondary-btn">
+                ← Previous
+            </a>
+
+            <a href="python-tuples-dictionaries.html" class="primary-btn">
+                Next →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LESSON COMPLETION SCRIPT -->
+
+    <script>
+
+        const completeLessonButton =
+            document.getElementById("completeLesson");
+
+        completeLessonButton.addEventListener("click", function () {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+            localStorage.setItem(
+                "pythonLesson7Completed",
+                "true"
+            );
+
+            alert("Lesson 7 completed successfully! 🎉");
+
+        });
+
+
+        // Keep completed status after refreshing
+
+        if (
+            localStorage.getItem("pythonLesson7Completed")
+            === "true"
+        ) {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

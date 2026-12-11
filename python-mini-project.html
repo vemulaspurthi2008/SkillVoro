@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Mini Project | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+
+                <h2>Skill<span>Voro</span></h2>
+
+                <p>Learn. Build. Achieve.</p>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LESSON -->
+
+    <section class="lesson-page">
+
+        <h1>
+            Python Mini Project 🎯
+        </h1>
+
+        <p>
+            Congratulations! You have learned the basic concepts
+            of Python. Now let's use them together in a small project.
+        </p>
+
+
+        <!-- PROJECT -->
+
+        <h2>
+            1. Student Marks Calculator
+        </h2>
+
+        <p>
+            In this project, we will calculate the total and average
+            marks of a student.
+        </p>
+
+
+        <!-- PYTHON CODE -->
+
+        <h2>
+            2. Python Code
+        </h2>
+
+        <pre><code>name = input("Enter student name: ")
+
+mark1 = int(input("Enter marks for Subject 1: "))
+mark2 = int(input("Enter marks for Subject 2: "))
+mark3 = int(input("Enter marks for Subject 3: "))
+
+total = mark1 + mark2 + mark3
+
+average = total / 3
+
+print("Student Name:", name)
+print("Total Marks:", total)
+print("Average Marks:", average)</code></pre>
+
+
+        <!-- CONCEPTS -->
+
+        <h2>
+            3. Concepts Used
+        </h2>
+
+        <ul>
+
+            <li>Variables</li>
+
+            <li>Data Types</li>
+
+            <li>Input and Output</li>
+
+            <li>Arithmetic Operators</li>
+
+            <li>Functions</li>
+
+        </ul>
+
+
+        <!-- WORKING PROJECT -->
+
+        <h2>
+            4. Try the Project 🧮
+        </h2>
+
+        <p>
+            Enter your name and marks below to calculate
+            the total and average.
+        </p>
+
+        <div class="project-calculator">
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter student name"
+            >
+
+            <input
+                type="number"
+                id="mark1"
+                placeholder="Subject 1 Marks"
+            >
+
+            <input
+                type="number"
+                id="mark2"
+                placeholder="Subject 2 Marks"
+            >
+
+            <input
+                type="number"
+                id="mark3"
+                placeholder="Subject 3 Marks"
+            >
+
+            <button
+                class="primary-btn"
+                onclick="calculateMarks()"
+            >
+                Calculate Result
+            </button>
+
+            <div id="marksResult"></div>
+
+        </div>
+
+
+        <!-- FINAL CHALLENGE -->
+
+        <h2>
+            5. Final Challenge 🏆
+        </h2>
+
+        <p>
+            Create a Python program that asks the user for their
+            name and three subject marks.
+        </p>
+
+        <p>
+            Your program should calculate the total and average
+            and display the result.
+        </p>
+
+
+        <!-- COURSE COMPLETION -->
+
+        <div class="completion-box">
+
+            <h2>
+                🎉 Congratulations!
+            </h2>
+
+            <p>
+                You have completed the SkillVoro Python Beginner Course!
+            </p>
+
+            <p>
+                Keep practicing and continue learning Python.
+            </p>
+
+        </div>
+
+
+        <!-- COMPLETE LESSON -->
+
+        <button id="completeLesson">
+            ✅ Mark Lesson as Complete
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <a href="python-strings.html" class="secondary-btn">
+                ← Previous
+            </a>
+
+            <a href="python-quiz.html" class="primary-btn">
+                Take Python Quiz 📝
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+    function calculateMarks() {
+
+        const name =
+            document.getElementById("studentName").value;
+
+        const mark1 =
+            Number(document.getElementById("mark1").value);
+
+        const mark2 =
+            Number(document.getElementById("mark2").value);
+
+        const mark3 =
+            Number(document.getElementById("mark3").value);
+
+        const result =
+            document.getElementById("marksResult");
+
+
+        if (
+            name === "" ||
+            document.getElementById("mark1").value === "" ||
+            document.getElementById("mark2").value === "" ||
+            document.getElementById("mark3").value === ""
+        ) {
+
+            result.innerHTML =
+                "⚠️ Please enter all details.";
+
+            return;
+        }
+
+
+        const total =
+            mark1 + mark2 + mark3;
+
+        const average =
+            total / 3;
+
+
+        result.innerHTML =
+            "🎓 Student Name: " + name + "<br>" +
+            "📚 Total Marks: " + total + "<br>" +
+            "📊 Average Marks: " + average.toFixed(2);
+
+    }
+
+
+    // LESSON COMPLETION
+
+    const completeLessonButton =
+        document.getElementById("completeLesson");
+
+    completeLessonButton.addEventListener("click", function () {
+
+        completeLessonButton.textContent =
+            "✅ Lesson Completed";
+
+        completeLessonButton.disabled = true;
+
+        localStorage.setItem(
+            "pythonLesson10Completed",
+            "true"
+        );
+
+        alert("Lesson 10 completed successfully! 🎉");
+
+    });
+
+
+    if (
+        localStorage.getItem("pythonLesson10Completed")
+        === "true"
+    ) {
+
+        completeLessonButton.textContent =
+            "✅ Lesson Completed";
+
+        completeLessonButton.disabled = true;
+
+    }
+
+    </script>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 SkillVoro. Learn. Build. Achieve.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

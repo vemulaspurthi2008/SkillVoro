@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Tuples & Dictionaries | SkillVoro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div class="logo-text">
+                <h2>Skill<span>Voro</span></h2>
+                <p>Learn. Build. Achieve.</p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- LESSON -->
+
+    <section class="lesson-page">
+
+        <h1>Python Tuples & Dictionaries</h1>
+
+        <p>
+            Tuples and dictionaries are used to store multiple
+            pieces of information in Python.
+        </p>
+
+
+        <!-- TUPLES -->
+
+        <h2>1. Tuples</h2>
+
+        <p>
+            A tuple is a collection of items that cannot be changed
+            after it is created.
+        </p>
+
+        <p>
+            Tuples are written using parentheses <b>( )</b>.
+        </p>
+
+        <pre>
+fruits = ("Apple", "Banana", "Mango")
+
+print(fruits)
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+('Apple', 'Banana', 'Mango')
+        </pre>
+
+
+        <!-- ACCESSING TUPLE -->
+
+        <h2>2. Accessing Tuple Items</h2>
+
+        <p>
+            We can access tuple items using their index.
+        </p>
+
+        <pre>
+fruits = ("Apple", "Banana", "Mango")
+
+print(fruits[0])
+print(fruits[2])
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+Apple
+Mango
+        </pre>
+
+
+        <!-- DICTIONARIES -->
+
+        <h2>3. Dictionaries</h2>
+
+        <p>
+            A dictionary stores information using
+            <b>key : value</b> pairs.
+        </p>
+
+        <pre>
+student = {
+    "name": "Spurthi",
+    "age": 18,
+    "course": "Python"
+}
+
+print(student)
+        </pre>
+
+
+        <!-- ACCESSING DICTIONARY -->
+
+        <h2>4. Accessing Dictionary Values</h2>
+
+        <p>
+            We can access a dictionary value using its key.
+        </p>
+
+        <pre>
+student = {
+    "name": "Spurthi",
+    "age": 18
+}
+
+print(student["name"])
+print(student["age"])
+        </pre>
+
+        <h3>Output:</h3>
+
+        <pre>
+Spurthi
+18
+        </pre>
+
+
+        <!-- ADDING VALUE -->
+
+        <h2>5. Adding a New Value</h2>
+
+        <p>
+            We can add a new key and value to a dictionary.
+        </p>
+
+        <pre>
+student = {
+    "name": "Spurthi",
+    "age": 18
+}
+
+student["course"] = "Python"
+
+print(student)
+        </pre>
+
+
+        <!-- PRACTICE -->
+
+        <h2>6. Practice Question 📝</h2>
+
+        <p>
+            Create a dictionary containing your name, age and
+            favorite subject. Print each value.
+        </p>
+
+
+        <!-- COMPLETE LESSON BUTTON -->
+
+        <button id="completeLesson">
+            ✅ Mark Lesson as Complete
+        </button>
+
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <a href="python-lists.html" class="secondary-btn">
+                ← Previous
+            </a>
+
+            <a href="python-strings.html" class="primary-btn">
+                Next →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LESSON COMPLETION SCRIPT -->
+
+    <script>
+
+        const completeLessonButton =
+            document.getElementById("completeLesson");
+
+        completeLessonButton.addEventListener("click", function () {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+            localStorage.setItem(
+                "pythonLesson8Completed",
+                "true"
+            );
+
+            alert("Lesson 8 completed successfully! 🎉");
+
+        });
+
+
+        // Keep completed status after refreshing
+
+        if (
+            localStorage.getItem("pythonLesson8Completed")
+            === "true"
+        ) {
+
+            completeLessonButton.textContent =
+                "✅ Lesson Completed";
+
+            completeLessonButton.disabled = true;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
